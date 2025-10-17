@@ -14,6 +14,8 @@ End time: 11.30 PM
 
 • We will manually design the project. 
 
+• Decision about the frameworks that we will use in our project.
+
 • The project will have 10 main features and some sub-features.
 
 • The project will have some common features like registration, login, and a home page.
