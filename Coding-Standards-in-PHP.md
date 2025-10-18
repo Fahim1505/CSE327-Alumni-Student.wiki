@@ -41,7 +41,8 @@ This section of the standard comprises what should be considered the standard co
  
    - Class names MUST be declared in `StudlyCaps`. 
    - Code written for PHP 5.3 and after MUST use formal namespaces.  
-   **For example:**
+
+     **For example:**
 
 
     ```php
