@@ -544,6 +544,111 @@ Coding standards and guidelines ensure consistency, readability and maintainabil
               // finally body
           }
           ```
+***
+5. **Operators**
+
+     - Style rules for operators are grouped by arity (the number of operands they take). 
+
+     - When space is permitted around an operator, multiple spaces MAY be used for readability purposes. 
+
+     - All operators not described here are left undefined. 
+
+     + 5.1: **Unary Operators**
+
+        + The increment/decrement operators MUST NOT have any space between the operator and operand. 
+
+          **For example:**
+          ```php
+          $i++;
+          ++$j;
+          ```
+     + 5.2: **Binary Operators**
+
+        + All binary arithmetic, comparison, assignment, bitwise, logical, string, and type operators MUST be preceded and followed by at least one space:  
+
+          **For example:**
+          ```php
+          if ($a === $b) {
+              $foo = $bar ?? $a ?? $b;
+          } elseif ($a > $b) {
+              $foo = $a + $b * $c;
+          }
+          ```
+***
+6. **Closures**
+
+     - Closures MUST be declared with a space after the `function` keyword, and a space before and after the `use` keyword.  
+
+     - The opening brace MUST go on the same line, and the closing brace MUST go on the next line following the body.  
+
+     - There MUST NOT be a space after the opening parenthesis of the argument list or variable list, and there MUST NOT be a space before the closing parenthesis of the argument list or variable list.  
+
+     - In the argument list and variable list, there MUST NOT be a space before each comma, and there MUST be one space after each comma.  
+
+     - Closure arguments with default values MUST go at the end of the argument list.  
+
+     - If a return type is present, it MUST follow the same rules as with normal functions and methods; if the `use` keyword is present, the colon MUST follow the `use` list closing parentheses with no spaces between the two characters. Style rules for operators are grouped by arity (the number of operands they take). 
+
+        **For example:**
+        ```php
+        <?php
+
+        $closureWithArgs = function ($arg1, $arg2) {
+            // body
+        };
+
+        $closureWithArgsAndVars = function ($arg1, $arg2) use ($var1, $var2) {
+            // body
+        };
+
+        $closureWithArgsVarsAndReturn = function ($arg1, $arg2) use ($var1, $var2): bool {
+            // body
+        };
+         ```
+
+     - Argument lists and variable lists MAY be split across multiple lines, where each subsequent line is indented once. When doing so, the first item in the list MUST be on the next line, and there MUST be only one argument or variable per line. 
+
+***
+6. **Closures**
+
+     - Anonymous Classes MUST follow the same guidelines and principles as closures in the above section.
+
+        **For example:**
+        ```php
+        <?php
+
+        $instance = new class {};
+        ```
+     - The opening brace MAY be on the same line as the `class` keyword so long as the list of `implements` interfaces does not wrap. If the list of interfaces wraps, the brace MUST be placed on the line immediately following the last interface.
+
+        **For example:**
+        ```php
+        <?php
+
+        // Brace on the same line
+        $instance = new class extends \Foo implements \HandleableInterface {
+            // Class content
+        };
+
+        // Brace on the next line
+        $instance = new class extends \Foo implements
+            \ArrayAccess,
+            \Countable,
+            \Serializable
+        {
+            // Class content
+        };        
+        ```
+
+
+
+        
+
+
+
+
+      
+
           
  
 
