@@ -372,8 +372,186 @@ Coding standards and guidelines ensure consistency, readability and maintainabil
            $foo->bar($arg1);
            Foo::bar($arg2, $arg3); 
           ``` 
-**
-3. **Control Structures**
+***
+4. **Control Structures**
+
+     The general style rules for control structures are as follows: 
+
+     - There MUST be one space after the control structure keyword 
+
+     - There MUST NOT be a space after the opening parenthesis 
+
+     - There MUST NOT be a space before the closing parenthesis 
+
+     - There MUST be one space between the closing parenthesis and the opening brace 
+
+     - The structure body MUST be indented once 
+
+     - The body MUST be on the next line after the opening brace 
+
+     - The closing brace MUST be on the next line after the body 
+     
+     The body of each structure MUST be enclosed by braces. This standardizes how the structures look and reduces the likelihood of introducing errors as new lines get added to the body. 
+
+      + 4.1: `if`, `elseif` **and** `else` 
+        
+        **The following example shows an `if` structure:**
+        ```php
+        <?php
+
+         if ($expr1) {
+             // if body
+         } elseif ($expr2) {
+             // elseif body
+         } else {
+             // else body;
+         }
+        ``` 
+
+        - The keyword `elseif` SHOULD be used instead of `else if` so that all control keywords look like single words. 
+
+        - Expressions in parentheses MAY be split across multiple lines, where each subsequent line is indented at least once. When doing so, the first condition MUST be on the next line.  
+
+        - The closing parenthesis and opening brace MUST be placed together on their own line with one space between them. Boolean operators between conditions MUST always be at the beginning or at the end of the line, not a mix of both.
+         
+          **For example:**
+          ```php
+          <?php
+
+          if (
+              $expr1
+              && $expr2
+          ) {
+              / if body
+          } elseif (
+              $expr3
+              && $expr4
+          ) {
+              // elseif body
+          }
+          ```
+     + 4.2: `switch`, `case`
+
+       **The following example shows a `switch` structure:**
+          ```php
+          <?php
+
+          switch ($expr) {
+              case 0:
+                  echo 'First case, with a break';
+                  break;
+              case 1:
+                  echo 'Second case, which falls through';
+                  // no break
+              case 2:
+              case 3:
+              case 4:
+                  echo 'Third case, return instead of break';
+                  return;
+              default:
+                  echo 'Default case';
+                  break;
+          }
+          ```
+        - The `case` statement MUST be indented once from `switch`, and the `break` keyword (or other terminating keywords) MUST be indented at the same level as the `case` body. 
+
+        - There MUST be a comment such as `// no break` when fall-through is intentional in a non-empty `case` body. 
+
+     + 4.3: `while`, `do-while`
+
+       **The following example shows a `while` statement:**
+          ```php
+          <?php
+
+          while ($expr) {
+              // structure body
+          }
+          ```
+        - Expressions in parentheses MAY be split across multiple lines, where each subsequent line is indented at least once. When doing so, the first condition MUST be on the next line. The closing parenthesis and opening brace MUST be placed together on their own line with one space between them. Boolean operators between conditions MUST always be at the beginning or at the end of the line, not a mix of both. These rules apply to the `switch` statement as well. 
+
+       **For example:**
+          ```php
+          <?php
+
+          while (
+              $expr1
+              && $expr2
+          ) {
+              // structure body
+          }
+          ```
+        - Similarly, in a `do while statement`, expressions in parentheses MAY be split across multiple lines, where each subsequent line is indented at least once. When doing so, the first condition MUST be on the next line. Boolean operators between conditions MUST always be at the beginning or at the end of the line, not a mix of both.
+
+       **For example:**
+          ```php
+          <?php
+
+          do {
+              // structure body;
+          } while (
+              $expr1
+              && $expr2
+          );
+          ```
+     + 4.4: `for`
+
+       **The following example shows a** `for` **statement:**
+          ```php
+          <?php
+
+          for ($i = 0; $i < 10; $i++) {
+         // for body
+         }
+          ```
+        - Expressions in parentheses MAY be split across multiple lines, where each subsequent line is indented at least once. When doing so, the first expression MUST be on the next line.  
+
+        - The closing parenthesis and opening brace MUST be placed together on their own line with one space between them.
+   
+          **The following example illustrates these:**
+          ```php
+          <?php
+
+          for (
+              $i = 0;
+              $i < 10;
+              $i++
+          ) {
+              // for body
+          }
+          ```
+     + 4.5: `foreach`
+
+          **The following example shows a** `foreach` **statement:**
+          ```php
+          <?php
+          foreach ($iterable as $key => $value) {
+              // foreach body
+          }
+          ```
+
+     + 4.6: `try`, `catch`, `finally`
+
+         **The following example shows a** `try-catch-finally` **statement:**
+         ```php
+          <?php
+          try {
+              // try body
+          } catch (FirstThrowableType $e) {
+              // catch body
+          } catch (OtherThrowableType | AnotherThrowableType $e) {
+              / catch body
+          } finally {
+              // finally body
+          }
+          ```
+          
+ 
+
+     
+          
+
+        
+   
           
 
         
