@@ -609,7 +609,7 @@ Coding standards and guidelines ensure consistency, readability and maintainabil
      - Argument lists and variable lists MAY be split across multiple lines, where each subsequent line is indented once. When doing so, the first item in the list MUST be on the next line, and there MUST be only one argument or variable per line. 
 
 ***
-6. **Closures**
+6. **Anonymous Classes**
 
      - Anonymous Classes MUST follow the same guidelines and principles as closures in the above section.
 
