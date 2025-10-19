@@ -43,26 +43,209 @@ This section of the standard comprises what should be considered the standard co
    - Code written for PHP 5.3 and after MUST use formal namespaces.  
 
      **For example:**
+       ```php
+       <?php
+       // PHP 5.3 and later:
+       namespace Vendor\Model;
+
+       class Foo
+       {
+       }
+       ```
+    - The header of a PHP file may consist of several different blocks. If present, each of the blocks below MUST be separated by a single blank line and MUST NOT contain a blank line. Each block MUST be in the order listed below, although blocks that are not relevant may be omitted:
+
+      - Opening `<?php` tag. 
+      - File-level docblock. 
+      - One or more declare statements. 
+      - The namespace declaration of the file. 
+      - One or more class-based `use` import statements. 
+      - One or more function-based `use` import statements. 
+      - One or more constant-based `use` import statements. 
+      - The remainder of the code in the file. 
+
+    + When a file contains a mix of HTML and PHP, any of the above sections may still be used. If so, they MUST be present at the top of the file, even if the remainder of the code consists of a closing PHP tag and then a mixture of HTML and PHP. 
+    + When the opening `<?php` tag is on the first line of the file, it MUST be on its own line with no other statements unless it is a file containing markup outside of PHP opening and closing tags
+    + Import statements MUST never begin with a leading backslash as they must always be fully qualified. 
+
+      **The following example illustrates a complete list of all blocks, where Foobar is an example class:**
+        ```php
+       <?php
+
+        /**
+       *This file contains an example of coding styles.
+      */
+
+      declare(strict_types=1);
+
+      namespace Vendor\Package;
+
+      use Vendor\Package\{ClassA as A, ClassB, ClassC as C};
+      use Vendor\Package\SomeNamespace\ClassD as D;
+      use Vendor\Package\AnotherNamespace\ClassE as E;
+
+      use function Vendor\Package\{functionA, functionB, functionC};
+      use function Another\Vendor\functionD;
+
+      use const Vendor\Package\{CONSTANT_A, CONSTANT_B, CONSTANT_C};
+      use const Another\Vendor\CONSTANT_D;
+
+      /**
+      * FooBar is an example class.
+      */
+      class FooBar
+      {
+        // ... additional PHP code ...
+      }
+        ```
+
+   - When wishing to declare strict types in files containing markup outside PHP opening and closing tags, the declaration MUST be on the first line of the file and include an opening PHP tag, the strict types declaration and closing tag. 
+
+     **For example:**
+
+       ```php
+       <?php declare(strict_types=1) ?>
+       <html>
+       <body>
+       <?php
+        // ... additional PHP code ...
+        ?>
+     </body>
+     </html
+     ```
+***
+3. **Classes, Properties and Methods**
+
+     + The term "class" refers to all classes, interfaces, and traits. 
+     + Any closing brace MUST NOT be followed by any comment or statement on the same line. 
+     + When instantiating a new class, parentheses MUST always be present even when there are no arguments passed to the constructor.  
+
+       **For example:**
+
+         ```php
+         new Foo();
+
+         ```
+     + 3.1: **Extends and Implements**
+        
+       + The `extends` and `implements` keywords MUST be declared on the same line as the class name. 
+
+       + The opening brace for the class MUST go on its own line; the closing brace for the class MUST go on the next line after the body. 
+
+       + Opening braces MUST be on their own line and MUST NOT be preceded or followed by a blank line. 
+
+       + Closing braces MUST be on their own line and MUST NOT be preceded by a blank line. 
+
+         **For example:**
+           ```php
+           <?php
+
+           namespace Vendor\Package;
+
+           use FooClass;
+           use BarClass as Bar;
+           use OtherVendor\OtherPackage\BazClass;
+
+           class ClassName extends ParentClass implements \ArrayAccess, \Countable
+           {
+            // constants, properties, methods
+           }
+           ```
+        + Lists of implements and, in the case of interfaces, extends MAY be split across multiple lines, where each subsequent line is indented once. When doing so, the first item in the list MUST be on the next line, and there MUST be only one interface per line. 
+
+          **For example:**
+            ```php 
+            <?php
+
+            namespace Vendor\Package;
+
+            use FooClass;
+            use BarClass as Bar;
+            use OtherVendor\OtherPackage\BazClass;
+
+            class ClassName extends ParentClass implements
+            \ArrayAccess,
+            \Countable,
+             \Serializable
+             {
+             // constants, properties, methods
+             }
+             ```
+     + 3.2: **Using Traits**
+       - The `use` keyword used inside the classes to implement traits MUST be declared on the next line after the opening brace. 
+
+         **For example:**
+           ```php
+           <?php
+
+           namespace Vendor\Package;
+
+           use Vendor\Package\FirstTrait;
+
+           class ClassName
+           {
+           use FirstTrait;
+           }
+           ```
+        - Each individual trait that is imported into a class MUST be included one-per-line and each inclusion MUST have its own use import statement.
+
+          **For example:**
+            ```php
+            <?php
+
+            namespace Vendor\Package;
+
+            use Vendor\Package\FirstTrait;
+            use Vendor\Package\SecondTrait;
+            use Vendor\Package\ThirdTrait;
+
+            class ClassName
+            {
+            use FirstTrait;
+            use SecondTrait;
+            use ThirdTrait;
+            }
+            ```
+     + 3.3: **Properties and Constants**
+       
+       - Visibility MUST be declared on all properties. 
+
+       - Visibility MUST be declared on all constants if your project PHP minimum version supports constant visibilities (PHP 7.1 or later). 
+
+       - The var keyword MUST NOT be used to declare a property. 
+
+       - There MUST NOT be more than one property declared per statement. 
+
+       - Property names MUST NOT be prefixed with a single underscore to indicate protected or private visibility. That is, an underscore prefix explicitly has no meaning. 
+
+       - There MUST be a space between type declaration and property name. 
+
+       - Whatever naming convention is used SHOULD be applied consistently within a reasonable scope. That scope may be vendor-level, package-level, class-level, or method-level. 
+
+         **The following is an example of a property declaration:**
+         ```php
+         <?php
+
+         namespace Vendor\Package;
+
+         class ClassName
+         {
+          public $foo = null;
+          public static int $bar = 0;
+          }
+          ```
+          
+
+        
+        
+           
+          
+      
+
+     
 
 
-    ```php
-    <?php
-    // PHP 5.3 and later:
-    namespace Vendor\Model;
 
-    class Foo
-    {
-    }
-   ```
-    The header of a PHP file may consist of several different blocks. If present, each of the blocks below MUST be separated by a single blank line and MUST NOT contain a blank line. Each block MUST be in the order listed below, although blocks that are not relevant may be omitted:
-   - Opening `<?php` tag. 
-   - File-level docblock. 
-   - One or more declare statements. 
-   - The namespace declaration of the file. 
-   - One or more class-based `use` import statements. 
-   - One or more function-based `use` import statements. 
-   - One or more constant-based `use` import statements. 
-   - The remainder of the code in the file. 
+ 
 
 
 
