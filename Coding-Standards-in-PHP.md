@@ -233,6 +233,35 @@ This section of the standard comprises what should be considered the standard co
           public static int $bar = 0;
           }
           ```
+     + 3.4: Methods and Functions
+       - Method names MUST be declared in camelCase(). 
+
+       - Visibility MUST be declared on all methods. 
+
+       - Method names MUST NOT be prefixed with a single underscore to indicate protected or private visibility. That is, an underscore prefix explicitly has no meaning. 
+
+       - Method and function names MUST NOT be declared with space after the method name.  
+
+       - The opening brace MUST go on its own line, and the closing brace MUST go on the next line following the body.  
+
+       - There MUST NOT be a space after the opening parenthesis, and there MUST NOT be a space before the closing parenthesis. 
+
+         **The following example illustrates a method declaration:** 
+         ```php
+         <?php
+
+         namespace Vendor\Package;
+
+         class ClassName
+         {
+          public function fooBarBaz($arg1, &$arg2, $arg3 = [])
+          {
+           // method body
+          }
+         }
+         ```
+
+         
           
 
         
