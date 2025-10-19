@@ -3,7 +3,7 @@
 #### _Ahnaf Nafim Shiraj_
 ###
 ***
-This section of the standard comprises what should be considered the standard coding elements that are required to ensure a high level of technical interoperability between shared PHP code. Coding standards and guidelines ensure consistent, readable, and maintainable code, promoting efficient development and error detection. They standardize naming, indentation, and documentation practices, reducing complexity and facilitating code reuse. Adhering to these practices enhances overall software quality and development efficiency. 
+Coding standards and guidelines ensure consistency, readability and maintainability, thereby allowing efficient development of the project as multiple collaborators work on different aspects of it. They also ensure error detection in the early phases, which reduces the extra cost incurred by the software project. Furthermore, they increase understandability by reducing the complexity of the overall code. The following section provides a series of coding standards which adhere to the PSR (PHP Standard Recommendations), particularly, the PSR-1 and PSR-12.
 ***
 1. **General**
      + **1.1: Files**
@@ -233,7 +233,7 @@ This section of the standard comprises what should be considered the standard co
           public static int $bar = 0;
           }
           ```
-     + 3.4: Methods and Functions
+     + 3.4: **Methods and Functions**
        - Method names MUST be declared in camelCase(). 
 
        - Visibility MUST be declared on all methods. 
@@ -260,8 +260,120 @@ This section of the standard comprises what should be considered the standard co
           }
          }
          ```
+         **The following example illustrates a function declaration:**
+         ```php
+         <?php
+         function fooBarBaz($arg1, &$arg2, $arg3 = [])
+         {
+          // function body
+         }
+         ```
+      + 3.5: **Method and Function Arguments**
 
-         
+        - In the argument list, there MUST NOT be a space before each comma, and there MUST be one space after each comma.  
+
+        - Method and function arguments with default values MUST go at the end of the argument list. 
+
+          **For example:**
+          ```php
+          <?php
+          namespace Vendor\Package;
+
+          class ClassName
+          {
+               public function foo(int $arg1, &$arg2, $arg3 = [])
+              {
+                // method body
+            }
+          }
+          ```
+        - Argument lists MAY be split across multiple lines, where each subsequent line is indented once. When doing so, the first item in the list MUST be on the next line, and there MUST be only one argument per line. 
+
+        - When the argument list is split across multiple lines, the closing parenthesis and opening brace MUST be placed together on their own line with one space between them. 
+          
+          **For example:**
+          ```php
+            <?php
+
+             namespace Vendor\Package;
+
+             class ClassName
+             {
+               public function aVeryLongMethodName(
+                    ClassTypeHint $arg1,
+                     &$arg2,
+                    array $arg3 = []
+               ) {
+                   // method body
+               }
+            }
+           ```
+        -  When you have a return type declaration present, there MUST be one space after the colon followed by the type declaration. The colon and declaration MUST be on the same line as the argument list closing parenthesis with no spaces between the two characters. 
+
+           **For example:**
+           ```php
+           <?php
+
+           declare(strict_types=1);
+
+           namespace Vendor\Package;
+
+           class ReturnTypeVariations
+           {
+               public function functionName(int $arg1, $arg2): string
+               {
+                   return 'foo';
+               }
+
+               public function anotherFunction(
+                   string $foo,
+                   string $bar,
+                   int $baz
+               ): string {
+                   return 'foo';
+               }
+           } 
+           ```      
+      + 3.6: `abstract`, `static` **and** `final`
+
+        - When present, the abstract and final declarations MUST precede the visibility declaration. 
+
+        - When present, the static declaration MUST come after the visibility declaration 
+
+           **For example:**
+           ```php
+           <?php
+
+           namespace Vendor\Package;
+
+           abstract class ClassName
+           {
+               protected static $foo;
+
+               abstract protected function zim();
+
+               final public static function bar()
+               {
+                   // method body
+               }
+           }
+           ``` 
+      + 3.7: **Method and Function Calls**
+
+        - When making a method or function call, there MUST NOT be a space between the method or function name and the opening parenthesis, there MUST NOT be a space after the opening parenthesis, and there MUST NOT be a space before the closing parenthesis.  
+
+        - In the argument list, there MUST NOT be a space before each comma, and there MUST be one space after each comma.  
+
+          **For example:**
+          ```php
+           <?php
+
+           bar();
+           $foo->bar($arg1);
+           Foo::bar($arg2, $arg3); 
+          ``` 
+**
+3. **Control Structures**
           
 
         
