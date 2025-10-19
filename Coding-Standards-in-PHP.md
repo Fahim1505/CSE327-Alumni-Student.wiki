@@ -1,6 +1,6 @@
 # Coding Standards in PHP
 ## Author:
-#### _Ahnaf Nafim Shiraj_
+#### _[  ]_
 ###
 ***
 Coding standards and guidelines ensure consistency, readability and maintainability, thereby allowing efficient development of the project as multiple collaborators work on different aspects of it. They also ensure error detection in the early phases, which reduces the extra cost incurred by the software project. Furthermore, they increase understandability by reducing the complexity of the overall code. The following section provides a series of coding standards which adhere to the PSR (PHP Standard Recommendations), particularly, the PSR-1 and PSR-12.
@@ -639,6 +639,13 @@ Coding standards and guidelines ensure consistency, readability and maintainabil
             // Class content
         };        
         ```
+***
+### References
+
+1. [PSR-1: Basic Coding Standard](https://www.php-fig.org/psr/psr-1/)
+2. [PSR-12: Extended Coding Style](https://www.php-fig.org/psr/psr-12/)
+3. [PER Coding Style 3.0](https://www.php-fig.org/per/coding-style/)
+4. [PHP Style Guide](https://gist.github.com/ryansechrest/8138375)
 
 
 
