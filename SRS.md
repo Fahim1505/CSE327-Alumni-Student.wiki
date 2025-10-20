@@ -3,9 +3,12 @@
 
 Software Requirements Specification (SRS) for Student Alumni Management System
 1. Introduction
+
 1.1 Purpose
 The purpose of this Software Requirements Specification (SRS) document is to describe the requirements, objectives, and overall functionalities of the Student Alumni Management System. This document defines how the system enables communication and collaboration between alumni and current students of an academic institution. It serves as a guide for developers, testers, and stakeholders throughout the system’s development and maintenance phases.
-[text](url)1.2 Intended Audience
+[text](url)
+
+1.2 Intended Audience
 This document is intended for:
 ●	Developers: To understand system functionality, architecture, and database integration.
 
