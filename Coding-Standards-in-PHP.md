@@ -647,7 +647,8 @@ Coding standards and guidelines ensure consistency, readability and maintainabil
 3. [PER Coding Style 3.0](https://www.php-fig.org/per/coding-style/)
 4. [PHP Style Guide](https://gist.github.com/ryansechrest/8138375)
 
-
+***
+#### [Coding Standards in PHP.docx](https://github.com/user-attachments/files/23005622/Coding.Standards.in.PHP.docx)
 
         
 
