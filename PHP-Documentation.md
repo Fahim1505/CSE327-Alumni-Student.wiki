@@ -83,7 +83,7 @@ PHPDoc follows a consistent, widely recognized format. Also it can automatically
 Properly documented code helps trace the logic of the program faster when fixing bugs or adding new features.
 * **Modern support:** It supports modern PHP features such as namespaces, closures, generics and PHP 7.0+
 ### Disadvantages:
-* **Time-Consuming to Write:**Adding detailed PHPDoc blocks for every function and variable can take significant extra time, especially for large projects.
+* **Time-Consuming to Write:** Adding detailed PHPDoc blocks for every function and variable can take significant extra time, especially for large projects.
 * **Can Become Outdated:**  If the code changes but the PHPDoc comments are not updated, the documentation can become misleading or incorrect.
 * **May Be Redundant for Simple Code:**  For small or self-explanatory functions, PHPDoc comments can feel unnecessary and make the file unnecessarily long.
 * **No Automatic Verification:** PHP doesn’t enforce the accuracy of PHPDoc tags, so developers must manually ensure the comments match the actual function behavior.
