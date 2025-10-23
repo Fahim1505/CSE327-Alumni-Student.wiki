@@ -175,11 +175,6 @@ FR10. Photo Gallery Management
 
 ●       Confirmation: Uploaded photos are displayed instantly in the gallery, and deleted images are permanently removed from the database. Also users will be able to reupload or edit action.
 
-FR11. User Profile Management
-●       Description: System enables users to view and update their personal information, including name, current work place, contact, email, social link. The profile data is securely stored and updated in the database.
-
-●      Confirmation: Updated profile details are reflected immediately upon saving, and changes are verified through a success message.
-
 3.2 Non-Functional Requirements
 
 NFR1. Performance
