@@ -144,4 +144,4 @@ class Achievement{
 ```
 [UML Class Diagram.pdf](https://github.com/user-attachments/files/23364258/UML.Class.Diagram.pdf)
 
-
+[UML Class Diagram V2.pdf](https://github.com/user-attachments/files/23367798/UML.Class.Diagram.V2.pdf)
