@@ -3,8 +3,6 @@
 This section outlines the detailed extended use cases for the Student Alumni Management System.  
 Click any of the following to jump directly to a specific use case.
 
----
-
 ## 🧭 Table of Contents
 
 1. [UC1: User Registration and Login](#uc1-user-registration-and-login)  
@@ -16,8 +14,6 @@ Click any of the following to jump directly to a specific use case.
 7. [UC7: Donation Management](#uc7-donation-management)  
 8. [UC8: Data Viewing and Search](#uc8-data-viewing-and-search)  
 9. [UC9: Photo Gallery Management](#uc9-photo-gallery-management)
-
----
 
 ## UC1: User Registration and Login
 
@@ -52,8 +48,6 @@ Account is created successfully and user is redirected to the respective dashboa
 **Exception Flow:**  
 - Database or server error → show “System unavailable. Please try again later.”
 
----
-
 ## UC2: Profile Management
 
 **Actors:** Student, Alumni  
@@ -81,8 +75,6 @@ Profile is successfully updated and saved in the database.
 **Exception Flow:**  
 - Database connection lost → show “Unable to update. Please try again later.”
 
----
-
 ## UC3: Announcement Management
 
 **Actors:** Alumni  
@@ -108,8 +100,6 @@ Announcements are successfully displayed to all users.
 
 **Exception Flow:**  
 - Database failure → show “Unable to save announcement.”
-
----
 
 ## UC4: Event Management
 
@@ -137,8 +127,6 @@ Event details are stored and displayed to all users.
 **Exception Flow:**  
 - Database error → show “Event creation failed.”
 
----
-
 ## UC5: Job Posting and Viewing
 
 **Actors:** Alumni (post), Student (view)  
@@ -163,8 +151,6 @@ Job posting is visible to all users.
 
 **Exception Flow:**  
 - Database failure → show “Unable to post job.”
-
----
 
 ## UC6: Achievement Sharing
 
@@ -191,8 +177,6 @@ Achievement is visible in the “Achievements” section.
 **Exception Flow:**  
 - Server issue → show “Unable to save achievement.”
 
----
-
 ## UC7: Donation Management
 
 **Actors:** Alumni, Student  
@@ -218,8 +202,6 @@ Donation records and totals are stored successfully.
 **Exception Flow:**  
 - Payment gateway error → show “Transaction failed.”
 
----
-
 ## UC8: Data Viewing and Search
 
 **Actors:** Student, Alumni  
@@ -243,8 +225,6 @@ Search results are displayed dynamically.
 
 **Exception Flow:**  
 - Database connection lost → show “Unable to fetch results.”
-
----
 
 ## UC9: Photo Gallery Management
 
