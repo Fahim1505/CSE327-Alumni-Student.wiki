@@ -1,4 +1,4 @@
-<p align="center"><b> UML Class Diagram (Implementation Perspective) </b></p>
+<p align="center"><b> UML Class Diagram (Implementation Perspective) for Alumni-Student Link </b></p>
 
 ```mermaid
 classDiagram
@@ -141,4 +141,6 @@ class Achievement{
 }
 
 ```
-<img width="1221" height="814" alt="UML Class Diagram" src="https://github.com/user-attachments/assets/9430360a-dc9c-4df9-ae56-244dd369eb80" />
+<img width="1186" height="731" alt="UML Class Diagram" src="https://github.com/user-attachments/assets/3e215b75-5d09-4c76-baf3-de06e9756a4a" />
+
+
