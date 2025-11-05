@@ -3,7 +3,7 @@
 This section outlines the detailed extended use cases for the Student Alumni Management System.  
 Click any of the following to jump directly to a specific use case.
 
-## 🧭 Table of Contents
+##  Table of Contents
 
 1. [UC1: User Registration and Login](#uc1-user-registration-and-login)  
 2. [UC2: Profile Management](#uc2-profile-management)  
