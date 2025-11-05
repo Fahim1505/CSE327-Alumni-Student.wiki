@@ -59,19 +59,14 @@
 
 ## Register & Login
 
-![alt](https://github.com/Fahim1505/CSE327-Alumni-Student/blob/main/wiki_images/Registration.png)
+![alt](https://github.com/Fahim1505/CSE327-Alumni-Student/blob/main/wiki_images/Regis.jpg)
 
-![alt](https://github.com/Fahim1505/CSE327-Alumni-Student/blob/main/wiki_images/Login.png)
+![alt](https://github.com/Fahim1505/CSE327-Alumni-Student/blob/main/wiki_images/login.jpg)
 
-### If we select alumni as a role then we can see the graduation year
-
-![alt](https://github.com/Fahim1505/CSE327-Alumni-Student/blob/main/wiki_images/Registration2.png)
 
 ## Profile Management
 
-![alt](https://github.com/Fahim1505/CSE327-Alumni-Student/blob/main/wiki_images/Profile%20Management.png)
-
-![alt](https://github.com/Fahim1505/CSE327-Alumni-Student/blob/main/wiki_images/Edit%20profile.png)
+![alt](https://github.com/Fahim1505/CSE327-Alumni-Student/blob/main/wiki_images/profile.jpg)
 
 ## Announcement Module
 
