@@ -1,3 +1,5 @@
+https://github.com/Fahim1505/CSE327-Alumni-Student/blob/main/wiki_images/MVC%20Model%20Diagram.jpg
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
