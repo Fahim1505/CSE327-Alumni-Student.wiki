@@ -1,0 +1,1 @@
+For architecture design pattern of our project we select MVC model 
